@@ -1,4 +1,4 @@
-This tutorial assumes you have followed the [Installation tutorial](https://github.com/osrf/vrx/wiki/tutorials-SystemSetupInstall) to set up your environment.
+This tutorial assumes you have followed the [Installation tutorial](https://github.com/osrf/vorc/wiki/Installation-on-Host) to set up your environment.
 
 Source ROS and your workspace built from source:
 ```bash
