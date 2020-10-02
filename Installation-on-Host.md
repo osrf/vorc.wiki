@@ -1,8 +1,6 @@
-This tutorial will walk you through the setup required to make a computer ready to run the VORC simulations. In order to run VORC, your computer will need a discrete graphics card and will need to satisfy the minimum [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements).
+This tutorial will walk you through the setup required to make a computer ready to run the VORC simulations. In order to run VORC, your computer will need a discrete graphics card and will need to satisfy the minimum [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements), which are same as those for VRX.
 
-These instructions contain information for preparing your system environment.
-
-# Install all prerequisites in your host system #
+# Install prerequisites
 
 Because the simulation uses some relatively new (as of winter 2019) features in ROS and Gazebo, it is highly recommended that you upgrade the packages installed on your system:
 ```bash
@@ -10,7 +8,7 @@ $ sudo apt update
 $ sudo apt full-upgrade
 ```
 
-Setup and install dependencies:
+Set up and install dependencies:
 ```bash
 $ sudo apt-get install -y lsb-release gnupg2 wget
 $ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
@@ -50,8 +48,12 @@ $ cd ~/vorc_ws
 $ colcon build
 ```
 
-Source the workspace and test it out:
+Source the workspace (you will need to do this in each new terminal):
 ```bash
 $ source install/setup.bash
+```
+
+Run the test environment:
+```bash
 $ roslaunch vorc_gazebo marina.launch
 ```
