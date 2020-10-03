@@ -4,15 +4,15 @@ This tutorial assumes you have followed the [Installation tutorial](https://gith
 
 Source ROS and your workspace built from source:
 ```bash
-$ source /opt/ros/melodic/setup.bash
-$ cd ~/vorc_ws
-$ source install/setup.bash
+source /opt/ros/melodic/setup.bash
+cd ~/vorc_ws
+source install/setup.bash
 ```
 Remember to source these in every new terminal.
 
 Run the example:
 ```bash
-$ roslaunch vorc_gazebo marina.launch
+roslaunch vorc_gazebo marina.launch
 ```
 
 This will launch a Gazebo GUI window similar to this:
@@ -62,7 +62,7 @@ roslaunch vrx_gazebo usv_joydrive.launch namespace:=cora
 
 Equivalently, you can launch the Marina environment with joystick enabled:
 ```bash
-$ roslaunch vorc_gazebo marina.launch joy:=true
+roslaunch vorc_gazebo marina.launch joy:=true
 ```
 
 For the default configuration, the left stick up/down axis (axis 1) is mapped to the left thruster and the right stick up/down axis (axis 3) is mapped to the right thruster. Therefore, pushing both sticks forward should drive the robot forward.
