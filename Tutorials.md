@@ -10,3 +10,4 @@
 
     * [Marina Basic](https://github.com/osrf/vorc/wiki/Marina-Basic): A simple base world with a surface vehicle.
 
+1. [Sensors](https://github.com/osrf/vorc/wiki/sensors): Sensor description, API and visualization.
