@@ -10,4 +10,6 @@
 
     * [Marina Basic](https://github.com/osrf/vorc/wiki/Marina-Basic): A simple base world with a surface vehicle.
 
+    * [VORC 2020 Tasks](https://github.com/osrf/vorc/wiki/Tasks): Individual tasks for VORC 2020
+
 1. [Sensors](https://github.com/osrf/vorc/wiki/sensors): Sensor description, API and visualization.
