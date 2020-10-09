@@ -21,7 +21,7 @@ Task status is published to `/vorc/task/info` (further details of the API are in
 rostopic echo /vorc/task/info
 ```
 
-## 3. Perception ##
+## Perception Task ##
 
 **Summary**: In this task, the vehicle remains in a fixed location and markers will appear in the field of view (see this [video](https://vimeo.com/321818142) for a demonstration of the expected behavior). The objective is to use perceptive sensors to identify the markers and report their locations.
 
