@@ -2,7 +2,7 @@
 
 1. Competition: Information on the 2020 Virtual Ocean Robotics challenge
     * [VORC Competition and Task Descriptions, Version 1.0, 19 October 2020](files/VORC2020_task_descriptions_latest.pdf): Defines the  phases of the competition, scoring, tasks and the API for each task.
-    * [VORC Technical Guide, Version 1.0, 10 October 2020](files/VORC2020_technical_guide_latest.pdf): Defines CoRa configuration (sensors and propulsion), environmental envelope (waves, wind, and visual conditions), task interface, how the competition will be implemented and how competitors will submit solutions.
+    * [VORC Technical Guide, Version 1.0, 19 October 2020](files/VORC2020_technical_guide_latest.pdf): Defines CoRa configuration (sensors and propulsion), environmental envelope (waves, wind, and visual conditions), task interface, how the competition will be implemented and how competitors will submit solutions.
 1. [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements)
     * The system requirements for VORC.
 1. [Gazebo Plugins](https://github.com/osrf/vrx/wiki/VRXGazeboPlugins)
