@@ -1,0 +1,22 @@
+# Documentation for Gazebo Virtual Ocean Robotics Challenge (VORC)
+
+1. Competition: Information on the 2020 Virtual Ocean Robotics challenge
+    * [VORC Competition and Task Descriptions, Version 1.0, 19 October 2020](files/VORC2020_task_descriptions_latest.pdf): Defines the  phases of the competition, scoring, tasks and the API for each task.
+    * [VORC Technical Guide, Version 1.0, 10 October 2020](files/VRX2020_technical_guide_latest.pdf): Defines CoRa configuration (sensors and propulsion), environmental envelope (waves, wind, and visual conditions), task interface, how the competition will be implemented and how competitors will submit solutions.
+1. [System Requirements](https://github.com/osrf/vorc/wiki/system_requirements)
+    * The system requirements for VORC.
+1. [Gazebo Plugins](https://github.com/osrf/vrx/wiki/VRXGazeboPlugins)
+    * Description of environmental and model plugins used in VRX
+
+If you use the VORC/VRX simulation in your work, please cite our summary publication, [Toward Maritime Robotic Simulation in Gazebo](https://wiki.nps.edu/display/BB/Publications?preview=/1173263776/1173263778/PID6131719.pdf): 
+
+```
+@InProceedings{bingham19toward,
+  Title                    = {Toward Maritime Robotic Simulation in Gazebo},
+  Author                   = {Brian Bingham and Carlos Aguero and Michael McCarrin and Joseph Klamo and Joshua Malia and Kevin Allen and Tyler Lum and Marshall Rawson and Rumman Waqar},
+  Booktitle                = {Proceedings of MTS/IEEE OCEANS Conference},
+  Year                     = {2019},
+  Address                  = {Seattle, WA},
+  Month                    = {October}
+}
+```
