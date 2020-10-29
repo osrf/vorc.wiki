@@ -46,7 +46,7 @@ We use the [teleop_twist_keyboard](http://wiki.ros.org/teleop_twist_keyboard) pa
 
 Be sure to specify the namespace to `cora` when you launch the keyboard control:
 ```
-roslaunch vrx_gazebo usv_keydrive.launch namespace:=cora
+roslaunch vorc_gazebo usv_keydrive.launch
 ```
 
 The control is identical to VRX. See the VRX [Keydrive Details](https://github.com/osrf/vrx/wiki/tutorials-keydrive_details) page for the details of how keyboard teleop is set up.
@@ -57,7 +57,7 @@ We use the [joy](http://wiki.ros.org/joy) and [joy_teleop](http://wiki.ros.org/j
 
 You can launch [usv_joydrive.launch](https://github.com/osrf/vorc/blob/master/vrx_gazebo/launch/usv_joydrive.launch) in another terminal for joystick control:
 ```
-roslaunch vrx_gazebo usv_joydrive.launch namespace:=cora
+roslaunch vorc_gazebo usv_joydrive.launch
 ```
 
 Equivalently, you can launch the Marina environment with joystick enabled:
