@@ -30,7 +30,7 @@ rostopic echo /vorc/task/info
    roslaunch vorc_gazebo station_keeping.launch
    ```
 1. Subscribe to the task-specific topics provided by the stationkeeping scoring plugin:
-    * The station-keeping goal (given as a [geographic_msgs/GeoPoseStamped](http://docs.ros.org/api/geographic_msgs/html/msg/GeoPoseStamped.html) message):
+    * The station-keeping goal (given as a [geographic_msgs/GeoPoseStamped](http://docs.ros.org/en/melodic/api/geographic_msgs/html/msg/GeoPoseStamped.html) message):
         * `rostopic echo /vorc/station_keeping/goal`
     * The current position error values:
         * `rostopic echo /vorc/station_keeping/pose_error`
@@ -79,7 +79,7 @@ rostopic echo /vorc/task/info
     * Each trial will last for 5 seconds.
     * Solutions must be submitted before the end of the trial.
     * Only the first submission for each trial will be considered.
-1. For further details, refer to the [perception scoring plugin](https://github.com/osrf/vorc/blob/master/vorc_gazebo/include/vorc_gazebo/perception_scoring_plugin.hh).
+1. For further details, refer to the [perception scoring plugin](https://github.com/osrf/vrx/blob/master/vrx_gazebo/include/vrx_gazebo/perception_scoring_plugin.hh).
 
 ## 4. Black Box Gymkhana Task ##
 
