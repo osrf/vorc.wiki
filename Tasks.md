@@ -45,7 +45,7 @@ rostopic echo /vorc/task/info
    roslaunch vorc_gazebo wayfinding.launch
    ```
 1. Subscribe to the task-specific topics provided by the wayfinding scoring plugin:
-    * The list of waypoints (given as a [geographic_msgs/GeoPath](http://docs.ros.org/api/geographic_msgs/html/msg/GeoPath.html) message):
+    * The list of waypoints (given as a [geographic_msgs/GeoPath](http://docs.ros.org/en/melodic/api/geographic_msgs/html/msg/GeoPath.html) message):
         * `rostopic echo /vorc/wayfinding/waypoints`
     * The current minimum errors achieved for each waypoint so far:
         * `rostopic echo /vorc/wayfinding/min_errors`
