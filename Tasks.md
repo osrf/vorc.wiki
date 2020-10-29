@@ -71,7 +71,7 @@ rostopic echo /vorc/task/info
    roslaunch vorc_gazebo localization_example.launch
    ```
 1. Trials will begin. Identify the type and location of the markers that appear during each trial.
-1. Publish landmark identification and localization solutions as a [geographic_msgs/GeoPoseStamped](http://docs.ros.org/api/geographic_msgs/html/msg/GeoPoseStamped.html) message to the `/vorc/perception/landmark` topic:
+1. Publish landmark identification and localization solutions as a [geographic_msgs/GeoPoseStamped](http://docs.ros.org/en/melodic/api/geographic_msgs/html/msg/GeoPoseStamped.html) message to the `/vorc/perception/landmark` topic:
    ```
    rostopic pub -1 /vorc/perception/landmark geographic_msgs/GeoPoseStamped '{header: {stamp: now, frame_id: "red_mark"}, pose: {position: {latitude: 21.30996, longitude: -157.8901, altitude: 0.0}}}'
    ```
