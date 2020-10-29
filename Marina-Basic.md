@@ -38,7 +38,7 @@ We can use the `rostopic pub` utility to publish individual messages:
 rostopic pub --once /cora/thrusters/right_thrust_cmd std_msgs/Float32 "data: 1.0"
 ```
 
-This will publish one message and cause the robot to rotate about the z-axis. The command will time out after a predetermined amount of time (the default is 1.0 s, but can be changed in the [thruster_config.xacro](https://github.com/osrf/vorc/blob/master/cora_description/urdf/thruster_config.xacro) SDF file).
+This will publish one message and cause the robot to rotate about the z-axis. The command will time out after a predetermined amount of time (the default is 1.0 s, but can be changed in the [cora_thruster_config.xacro](https://github.com/osrf/vorc/blob/master/cora_description/urdf/cora_thruster_config.xacro) SDF file).
 
 ## Option 2: keyboard
 
@@ -55,7 +55,7 @@ The control is identical to VRX. See the VRX [Keydrive Details](https://github.c
 
 We use the [joy](http://wiki.ros.org/joy) and [joy_teleop](http://wiki.ros.org/joy_teleop) packages, along with a custom [twist2thrust.py]( https://github.com/osrf/vrx/blob/master/vrx_gazebo/nodes/twist2thrust.py) node to convert Twist messages from the standard teleop to two Float32 messages for the thruster plugin.
 
-You can launch [usv_joydrive.launch](https://github.com/osrf/vorc/blob/master/vrx_gazebo/launch/usv_joydrive.launch) in another terminal for joystick control:
+You can launch [usv_joydrive.launch](https://github.com/osrf/vorc/blob/master/vorc_gazebo/launch/usv_joydrive.launch) in another terminal for joystick control:
 ```
 roslaunch vorc_gazebo usv_joydrive.launch
 ```
