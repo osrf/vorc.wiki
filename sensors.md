@@ -14,7 +14,9 @@ If you're a VORC participant is not allowed to modify the position of specificat
 
 If you have not done so already, first run the simulation:
 
+```
 roslaunch vorc_gazebo marina.launch
+```
 
 Leave this simulation running for the remainder of the tutorial. In the steps below, you will use the robot_state_publisher to make the simulated data available to RViz.
 
