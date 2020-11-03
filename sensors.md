@@ -47,7 +47,7 @@ $ rosrun robot_state_publisher robot_state_publisher
 To open RViz with a configuration made for the CoRa model, open a third terminal and run:
 
 ```
-roslaunch vprc_gazebo rviz_vorc.launch
+roslaunch vorc_gazebo rviz_vorc.launch
 ```
 
 RViz should open and display the WAM-V and a camera! Try driving around to see the robot move both in Gazebo and RViz.
