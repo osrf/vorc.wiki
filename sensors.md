@@ -32,7 +32,7 @@ There are (at least) two options for doing this:
 If you are using the example cora.urdf, you can simply run:
 
 ```
-$ roslaunch vorc_gazebo localization_example.launch
+roslaunch vorc_gazebo localization_example.launch
 ```
 
 This will run robot_state_publisher along with a localization node which fuses the GPS and IMU into the robot's global pose and publishes it to the odom frame.
@@ -41,7 +41,7 @@ Option 2: Using custom URDF
 If you are using a custom URDF without the standard GPS/IMU configuration, you can run the robot_state_publisher alone:
 
 ```
-$ rosrun robot_state_publisher robot_state_publisher
+rosrun robot_state_publisher robot_state_publisher
 ```
 
 ## Running RViz
