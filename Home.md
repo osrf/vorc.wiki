@@ -10,7 +10,7 @@ This is the entry point for teams participating in VORC.
 1. [Tutorials](https://github.com/osrf/vorc/wiki/tutorials)
     * A set of tutorials to help you get started with VORC.
 1. [Gazebo Plugins](https://github.com/osrf/vrx/wiki/VRXGazeboPlugins)
-    * Description of environmental and model plugins used in VORC/VRX
+    * Description of environmental and model plugins used in VORC/VRX.
 
 If you use the VORC/VRX simulation in your work, please cite our summary publication, [Toward Maritime Robotic Simulation in Gazebo](https://wiki.nps.edu/display/BB/Publications?preview=/1173263776/1173263778/PID6131719.pdf):
 
