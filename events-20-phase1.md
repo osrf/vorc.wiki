@@ -11,7 +11,7 @@ Videos should be limited to no more than 5 minutes in length.
 ## Preparing your system
 
  * Teams have access to the [VORC code](https://github.com/osrf/vorc) and [tutorials](https://github.com/osrf/vorc/wiki/tutorials) to support setting up their local development environment.
- * [The VORC task description](https://github.com/osrf/vorc/wiki/files/VORC2020_task_descriptions_latest.pdf) and [technical guide](https://github.com/osrf/vorc/wiki/files/VORC2020_technical_guide_latest.pdf) documents have all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
+ * [The VORC task description](https://github.com/osrf/vorc/wiki/files/VORC2020_task_descriptions_latest.pdf) and [technical guide](https://github.com/osrf/vorc/wiki/files/VORC2020_technical_guide_latest.pdf) have all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
  * For technical support, teams are encouraged to submit to the [VORC issue tracker](https://github.com/osrf/vorc/issues).
 
 
@@ -28,8 +28,4 @@ We expect to receive a single file from each competitor:
 
 | Date                          | Description                            |
 |-------------------------------|----------------------------------------|
-| 2019, September 23, 23:59 PST | Deadline for submitting your video     |
-| 2019, September 24, 23:59 PST | Deadline for submitting a correction   |
-| 2019, October    4            | Results published                      |
-
-Note: We'll allocate an extra day in the schedule (September 24) for fixing any problems related with the content of `video_link.txt` (e.g.: A typo writing the URL of the video). Teams are not allowed to modify the video after the deadline on September 23.
+| 2020, November 23, 23:59 PST  | Deadline for submitting your video     |
