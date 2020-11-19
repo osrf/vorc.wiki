@@ -3,12 +3,14 @@
 This is the entry point for teams participating in VORC.
 
 ## VORC 2020 Events and Deadlines
-* **November 23, 23:59 PST**, [Phase 1](https://github.com/osrf/vrx/wiki/events-19-phase1_helloworld): The first milestone for VORC.
+* **November 23, 23:59 PST**, [Phase 1](): The first milestone for VORC.
 * **December 7-11, 23:59 PST**, Phase 2: The main competition event
 
 ## Competition Rules and Technical Details
-* [VORC Competition and Task Descriptions, Version 1.0, 19 October 2020](files/VORC2020_task_descriptions_latest.pdf): Defines the  phases of the competition, scoring, tasks and the API for each task.
-* [VORC Technical Guide, Version 1.0, 19 October 2020](files/VORC2020_technical_guide_latest.pdf): Defines CoRa configuration (sensors and propulsion), environmental envelope (waves, wind, and visual conditions), task interface, how the competition will be implemented and how competitors will submit solutions.
+* [VORC Competition and Task Descriptions, Version 1.0, 19 October 2020](files/VORC2020_task_descriptions_latest.pdf): 
+    * Defines the  phases of the competition, scoring, tasks and the API for each task.
+* [VORC Technical Guide, Version 1.0, 19 October 2020](files/VORC2020_technical_guide_latest.pdf):
+    * Defines CoRa configuration (sensors and propulsion), environmental envelope (waves, wind, and visual conditions), task interface, how the competition will be implemented and how competitors will submit solutions.
 
 ## Getting Started
 
