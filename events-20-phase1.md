@@ -10,8 +10,8 @@ Videos should be limited to no more than 5 minutes in length.
 
 ## Preparing your system
 
- * Teams have access to the [VORC code, documentation and tutorials](https://github.com/osrf/vorc) to support setting up their local development environment.
- * [The VORC task description](https://github.com/osrf/vorc/wiki/documentation) document has all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
+ * Teams have access to the [VORC code](https://github.com/osrf/vorc) and [tutorials](https://github.com/osrf/vorc/wiki/tutorials) to support setting up their local development environment.
+ * [The VORC task description](https://github.com/osrf/vorc/wiki/files/VORC2020_task_descriptions_latest.pdf) and [technical guide](https://github.com/osrf/vorc/wiki/files/VORC2020_technical_guide_latest.pdf) documents have all the details about the tasks and about the environmental envelope expected in the unseen competition scenarios.
  * For technical support, teams are encouraged to submit to the [VORC issue tracker](https://github.com/osrf/vorc/issues).
 
 
