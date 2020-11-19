@@ -28,4 +28,7 @@ We expect to receive a single file from each competitor:
 
 | Date                          | Description                            |
 |-------------------------------|----------------------------------------|
-| 2020, November 23, 23:59 PST  | Deadline for submitting your video     |
+| 2020, November 23, 23:59 PT   | Deadline for submitting your video     |
+| 2020, November 24, 23:59 PT   | Deadline for submitting a correction   |
+
+Note: We'll allocate an extra day in the schedule (November 24) for fixing any problems related with the content of `video_link.txt` (e.g.: A typo writing the URL of the video). Teams are not allowed to modify the video after the deadline on November 23.
