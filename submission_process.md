@@ -82,5 +82,3 @@ Make sure to select your branch on the left box and target your pull request aga
 Be sure to include the year, name of the event and your team name in the title. E.g.: 2020/phase1/team_or
 
 Click on the `Create pull request` button and wait for your pull request to be approved and merged.
-
-![vrx-events_pr_example.png](images/297094918-vrx-events_pr_example.png)
