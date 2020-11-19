@@ -21,13 +21,13 @@ cd ~/vorc-events
 
 ### Add your submission files
 
-1 . Navigate to the phase where you plan to participate (e.g.: `2029/phase1`)
+1 . Navigate to the phase where you would like to make a submission (e.g.: `2020/phase1`)
 
 ```
-cd <year>/<event>
+cd <year>/<phase>
 ```
 
-**Note:** Substitute <year> and <event> with the year and event that you plan to participate.
+**Note:** Substitute <year> and <phase> with the year and phase that you plan to participate.
 
 2 . Create a directory with your team name under the current event:
 
@@ -38,19 +38,14 @@ cd <teamname>
 
 **Note:** Substitute <teamname> with your team name.
 
-3 . Copy all files required for the evaluation. Follow the instructions detailed in the event page for the complete list of files to be submitted.
-
-### Test your submission
-
-Before submitted your pull request we recommend that you test your submission to verify that it works as expected. Instructions for testing are available [here](https://github.com/osrf/vrx/wiki/Testing%20your%20submission).
-
+3 . Copy all files required for the evaluation. Refer to the appropriate instructions for the phase for a complete list of files to be submitted.
 
 ### Submit your pull request
 
 1 . In preparation for your pull request, create a branch, e.g.:
 
 ```
-git checkout -b 2019_rehearsal_team_osrf
+git checkout -b 2020_phase1_team_or
 ```
 
 2 . Add your files on the next commit, e.g.:
@@ -69,25 +64,22 @@ git status
 
 Commit your changes locally:
 ```
-git commit -m "Team OSRF submission for 2019/rehearsal event."
+git commit -m "Team OR submission for VORC 2020/phase1."
 ```
-* The `-m TEXT` argument provides a commit message/comment.
-
-The push the local changes to the remote (online) repository.
+Push the local changes to the remote (online) repository.
 ```
-git push -u origin 2019_rehearsal_team_osrf
+git push -u origin 2020_phase1_team_or
 ```
 
-5 . Open a pull request for `vrx-events` on this link:
+5 . Open a pull request for `vorc-events` with this link:
 
-https://github.com/<yourname>/vrx-events/pulls/new
+https://github.com/<yourname>/vorc-events/pulls/new
 
 **Note:** Substitute <yourname> with your GitHub account username.
 
-Make sure to select your branch on the left box and target your pull request against the `osrf/vrx-events` repository to the `master` branch.
+Make sure to select your branch on the left box and target your pull request against the `osrf/vorc-events` repository to the `master` branch.
 
-
-Be sure to include the year, name of the event and your team name in the title. E.g.: 2019/rehearsal/team_osrf
+Be sure to include the year, name of the event and your team name in the title. E.g.: 2020/phase1/team_or
 
 Click on the `Create pull request` button and wait for your pull request to be approved and merged.
 
