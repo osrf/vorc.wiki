@@ -88,3 +88,5 @@ Be sure to include the year, name of the event and your team name in the title o
 * E.g.: 2020/phase1/team_or
 
 Click on the new **Create pull request** button and wait for your pull request to be approved and merged.
+
+![github_vorc_create_pr.png](images/github_vorc_create_pr.png)
