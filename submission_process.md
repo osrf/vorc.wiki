@@ -8,14 +8,14 @@ Submissions will be made though the [vorc-events](https://github.com/osrf/vorc-e
 
 2 . You can choose a custom name for the repository, but here we will leave the default value `vorc-events`.
 
-3 . After you finish the fork process, you should have a copy of `vorc-events` on https://github.com/&lt;yourname/vorc-events.
+3 . After you finish the fork process, you should have a copy of `vorc-events` on https://github.com/ \<yourname>/vorc-events.
 
-**Note:** Throughout these tutorials, substitute `<yourname>` with your GitHub account username.
+**Note:** Throughout these tutorials, substitute `YOURNAME` with your GitHub account username.
 
 ### Clone the forked repository
 Now that you've created a fork of the repository, use `git` to clone it to your local computer:
 ```
-git clone https://github.com/yourname/vorc-events
+git clone https://github.com/&lt;yourname>/vorc-events
 cd ~/vorc-events
 ```
 
@@ -32,11 +32,11 @@ cd `year`/`phase`
 2 . Create a directory with your team name under the current event:
 
 ```
-mkdir <teamname>
-cd <teamname>
+mkdir \<teamname>
+cd &lt;teamname&gt;
 ```
 
-**Note:** Substitute <teamname> with your team name.
+**Note:** Substitute TEAMNAME with your team name.
 
 3 . Copy all files required for the evaluation. Refer to the appropriate instructions for the phase for a complete list of files to be submitted.
 
