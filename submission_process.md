@@ -70,7 +70,7 @@ git commit -m "Team OR submission for VORC 2020/phase1."
 ```
 Push the local changes to the remote (online) repository.
 ```
-git push -u origin 2020_phase1_team_or
+git push --set-upstream origin 2020_phase1_team_or
 ```
 
 5 . Open a pull request for `vorc-events` with this link:
