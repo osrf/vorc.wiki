@@ -3,7 +3,7 @@
 This is the entry point for teams participating in VORC.
 
 ## VORC 2020 Events and Deadlines
-* **November 23, 23:59 PST**, [Phase 1](): The first milestone for VORC.
+* **November 23, 23:59 PST**, [Phase 1](https://github.com/osrf/vorc/wiki/events-20-phase1): The first milestone for VORC.
 * **December 7-11, 23:59 PST**, Phase 2: The main competition event
 
 ## Competition Rules and Technical Details
