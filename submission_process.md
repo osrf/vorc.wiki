@@ -82,8 +82,9 @@ ht<span>tps://</span>github.com/`<yourname>`/vorc-events/pulls/new
 * Click **New pull request**
 * Select the `osrf/vorc-events` as the base repository in the left dropdown list and choose the `main` branch as the base.
 * Select your fork, `<yourname>/vorc-events`, as the head repository in the right dropdown list and choose your branch as the head ref (e.g. `compare: 2020_phase1_team_or`).
+* Click the **Create pull request** button to bring up the title and comments section for the new request.
 
 Be sure to include the year, name of the event and your team name in the title of the request.
 * E.g.: 2020/phase1/team_or
 
-Click on the **Create pull request** button and wait for your pull request to be approved and merged.
+Click on the new **Create pull request** button and wait for your pull request to be approved and merged.
