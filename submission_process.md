@@ -8,14 +8,14 @@ Submissions will be made though the [vorc-events](https://github.com/osrf/vorc-e
 
 2 . You can choose a custom name for the repository, but here we will leave the default value `vorc-events`.
 
-3 . After you finish the fork process, you should have a copy of `vorc-events` on https://github.com/ \<yourname>/vorc-events.
+3 . After you finish the fork process, you should have a copy of `vorc-events` on ht<span>tps://</span>github.com/`<yourname>`/vorc-events.
 
-**Note:** Throughout these tutorials, substitute `YOURNAME` with your GitHub account username.
+**Note:** Throughout these tutorials, substitute `<yourname>` with your GitHub account username.
 
 ### Clone the forked repository
 Now that you've created a fork of the repository, use `git` to clone it to your local computer:
 ```
-git clone https://github.com/&lt;yourname>/vorc-events
+git clone https://github.com/<yourname>/vorc-events
 cd ~/vorc-events
 ```
 
@@ -24,19 +24,19 @@ cd ~/vorc-events
 1 . Navigate to the phase where you would like to make a submission (e.g.: `2020/phase1`)
 
 ```
-cd `year`/`phase`
+cd <year>/<phase>
 ```
 
-**Note:** Substitute `year` and `phase` with the year and phase that you plan to participate.
+**Note:** Substitute `<year>` and `<phase>` with the year and phase that you plan to participate.
 
 2 . Create a directory with your team name under the current event:
 
 ```
-mkdir \<teamname>
-cd &lt;teamname&gt;
+mkdir <teamname>
+cd <teamname>
 ```
 
-**Note:** Substitute TEAMNAME with your team name.
+**Note:** Substitute `<teamname>` with your team name.
 
 3 . Copy all files required for the evaluation. Refer to the appropriate instructions for the phase for a complete list of files to be submitted.
 
@@ -73,9 +73,9 @@ git push -u origin 2020_phase1_team_or
 
 5 . Open a pull request for `vorc-events` with this link:
 
-https://github.com/<yourname>/vorc-events/pulls/new
+ht<span>tps://</span>github.com/`<yourname>`/vorc-events/pulls/new
 
-**Note:** Substitute <yourname> with your GitHub account username.
+**Note:** Substitute `<yourname>` with your GitHub account username.
 
 Make sure to select your branch on the left box and target your pull request against the `osrf/vorc-events` repository to the `master` branch.
 
