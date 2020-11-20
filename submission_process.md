@@ -39,6 +39,8 @@ cd <teamname>
 **Note:** Substitute `<teamname>` with your team name.
 
 3 . Copy all files required for the evaluation. Refer to the appropriate instructions for the phase for a complete list of files to be submitted.
+    * [Phase 1 Instructions](https://github.com/osrf/vorc/wiki/events-20-phase1)
+    * Phase 2 Instructions
 
 ### Submit your pull request
 
