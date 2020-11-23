@@ -91,7 +91,7 @@ rostopic echo /vorc/task/info
    ```
 1. Subscribe to the task-specific topics provided by the gymkhana scoring plugin:
     * Top-level task status has the timeout and final score
-        * `rostopic echo /vorc/gymkhana/task/info`
+        * `rostopic echo /vorc/task/info`
         * Note that even though the navigation and station-keeping portions each has its own `task/info` topics, the final timeout and score go by the top-level topic.
     * The navigation channel portion has no specific topics. However, Gazebo messages such as `[Msg] New gate crossed!` and `[Msg] Course completed!` will be printed to the terminal, if you launch the task with argument `extra_gazebo_args:=--verbose`
     * The black box station-keeping portion has topics for the goal and errors.
