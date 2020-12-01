@@ -8,7 +8,7 @@ To participate in the VORC teams must create a Docker image that runs their virt
 
 ## Getting Started with Docker
 * [Docker Orientation for VORC](https://github.com/osrf/vorc/wiki/vorc_docker_orientation)
-* Installing Docker
+* [Installing Docker](installing_docker)
 
 ## Building your Docker image
 * Option 1: Manual build from a base image
