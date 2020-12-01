@@ -28,6 +28,8 @@ Once you submit the pull request, the VORC technical team will check that your D
 | 2020, December   7, 0:00 PST  | Phase 2 submission window opens        |
 | 2020, December  11, 23:59 PST | Phase 2 submission window closes       |
 
+## Submission Window
+
 Only one submission is permitted; however, during the submission window the VORC technical team will make all reasonable efforts to check
 that submissions are functioning properly and can be run in the competition environment.
 * The intent of the window is to allow teams to correct errors in the submission format that might prevent the evaluation of their solution.
