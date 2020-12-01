@@ -9,9 +9,9 @@ This is the entry point for teams participating in VORC.
 How to download your log files after an event.
 
 ## Competition Rules and Technical Details
-* [VORC Competition and Task Descriptions, Version 1.0, 19 October 2020](files/VORC2020_task_descriptions_latest.pdf): 
+* [VORC Competition and Task Descriptions, Version 1.1, 1 December 2020](files/VORC2020_task_descriptions_latest.pdf): 
     * Defines the  phases of the competition, scoring, tasks and the API for each task.
-* [VORC Technical Guide, Version 1.0, 19 October 2020](files/VORC2020_technical_guide_latest.pdf):
+* [VORC Technical Guide, Version 1.1, 1 December 2020](files/VORC2020_technical_guide_latest.pdf):
     * Defines CoRa configuration (sensors and propulsion), environmental envelope (waves, wind, and visual conditions), task interface, how the competition will be implemented and how competitors will submit solutions.
 
 ## Getting Started
