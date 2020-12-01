@@ -3,7 +3,13 @@
 For the VORC 2020 Phase 2, teams will submit a single system designed to solve each of the four VORC 2020 tasks. Please refer to the [Competition Rules and Technical Details](https://github.com/osrf/vorc/wiki#competition-rules-and-technical-details) for a detailed breakdown of each task, the environmental envelope, scoring, etc.
 
 ## Preparing your submission
-Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for instructions about how to create your own Docker image.
+To participate in the VORC, teams must:
+* Develop a virtual autonomous system that solves the tasks.
+* Create a [Docker](https://docs.docker.com/) image that runs the autonomous system.
+* Upload the Docker image to a DockerHub repository.
+* Follow the submission instructions below.
+
+Follow [this tutorial]() for instructions about how to create your own Docker image.
 
 ## Submission process
 
