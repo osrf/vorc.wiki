@@ -9,7 +9,7 @@ To participate in the VORC, teams must:
 * Upload the Docker image to a DockerHub repository.
 * Follow the submission instructions below.
 
-Follow [this tutorial]() for instructions about how to create your own Docker image.
+Follow [this tutorial](https://github.com/osrf/vorc/wiki/creating_docker_image) for instructions about how to create your own Docker image.
 
 ## Submission process
 
