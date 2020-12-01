@@ -23,7 +23,7 @@ We will now make some changes to the container from the interactive Bash session
 
 * This initial image is very barebones. It does not have a text editor yet, so we will install one now:
 ```
-apt-get update && apt-get install -y nano
+apt update && apt install -y nano
 ```
 * Optionally, replace `nano` with your text editor of choice.  
 * Use the text editor to edit `ros_entrypoint.sh`. 
