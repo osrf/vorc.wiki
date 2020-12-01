@@ -1,5 +1,3 @@
-**DRAFT IN PROGRESS**
-
 # Installing Docker
 
 ## Verify System Requirements
