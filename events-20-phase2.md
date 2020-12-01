@@ -19,11 +19,13 @@ We expect to receive from each team a single file:
 * It should contain the name of a Docker image to be pulled from DockerHub.
 * For example, if the Dockerhub repository is `teamdockerhubrepo`, the image name is `phase2solution` and the tag is `final` the contents of `dockerhub_image.txt` would simply be `teamdockerhubrepo/phase2solution:final`.
 
-### Private DockerHub repositories
+See the [submission process section](https://github.com//osrf/vrx/wiki-submission_process) in the wiki for instructions about how to submit this file.
+
+#### Private DockerHub repositories
 
 **If you are using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user so we can access your solution.** 
 
-See the [submission process section](https://github.com//osrf/vrx/wiki-submission_process) in the wiki for instructions about how to submit these files.
+#### Acceptance Criteria
 
 Once you submit the pull request, the VORC technical team will check that your DockerHub image is accessible by the `virtualrobotx` DockerHub user. If it is accessible, the pull request will be merged.  
 
