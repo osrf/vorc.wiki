@@ -23,11 +23,12 @@ See the [submission process section](https://github.com//osrf/vrx/wiki-submissio
 
 #### Private DockerHub repositories
 
-**If you are using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user so we can access your solution.** 
+* **Important**: If you are using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user so we can access your solution. 
 
 #### Acceptance Criteria
 
-Once you submit the pull request, the VORC technical team will check that your DockerHub image is accessible by the `virtualrobotx` DockerHub user. If it is accessible, the pull request will be merged.  
+* Once you submit the pull request, the VORC technical team will check that your DockerHub image is accessible by the `virtualrobotx` DockerHub user. 
+* If it is accessible, the pull request will be merged.  
 
 ## Important dates
 
