@@ -1,5 +1,5 @@
 This tutorial will walk you through the setup required to make a computer ready to run the VORC simulations.
-In order to run VORC, your computer will need a discrete graphics card and will need to satisfy the minimum [System Requirements](https://github.com/osrf/vrx/wiki/system_requirements), which are same as those for VRX.
+In order to run VORC, your computer will need a discrete graphics card and will need to satisfy the minimum [System Requirements](system_requirements).
 
 Please check your ROS and Gazebo versions in the requirements above to avoid complications in compiling.
 You may want to uninstall existing versions of Gazebo.
