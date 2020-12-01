@@ -1,12 +1,34 @@
 **DRAFT IN PROGRESS**
+# Overview
+This guide will walk you through a process of building your Docker image by starting with a base image environment and executing commands to set up your system, just as you would when working directly on a host. You will then save your results by committing these commands back to the image. 
 
-## Option 1: Pull the ROS Melodic Docker image and manually run desired commands to setup the system
+### Notes:
+* This method of working may be more intuitive to first-time Docker users who are accustomed to working directly on the host machine.
+* The final step of committing back to the image is crucial. If you do not commit your work, it will be lost when the container stops.
+* If you are comfortable with Docker you may prefer to create the image using a Dockerfile and entrypoint script.
 
-* Run `docker run --name my_container -it ros:melodic-ros-base`. This will pull the `ros:melodic-ros-base` image from DockerHub and create a container of that image called `my_container. `-it` is added so that when this is complete, it starts an interactive Bash session for you to run commands. This may take a few minutes to run.
+# Development Process
 
-* This Bash session is very barebones. It does not have a text editor yet, so we will install one now. From the created interactive Bash session, run `apt-get update && apt-get install -y nano` or replace `nano` with your text editor of choice.  
+## Pull the Base Image
+Run 
+```
+docker run --name my_container -it ros:melodic-ros-base
+```
+* This will pull the `ros:melodic-ros-base` image from DockerHub and create a container of that image called `my_container`.
+* `-it` is added so that when this is complete, it starts an interactive Bash session for you to run commands.
+* This may take a few minutes to run while it downloads and extracts the image layers.
 
-* Use the text editor to edit `ros_entrypoint.sh`. Eg. `nano /ros_entrypoint.sh`. This is a script that is run immediately after your container has been built. Replace all the text with the following:
+## Modify the Image Environment
+This initial image is very barebones. It does not have a text editor yet, so we will install one now. 
+* From the interactive Bash session you just initiated, run
+```
+apt-get update && apt-get install -y nano
+```
+* Optionally, replace `nano` with your text editor of choice.  
+* Use the text editor to edit `ros_entrypoint.sh`. 
+    * E.g. `nano /ros_entrypoint.sh`.
+    * This is a script that will be run immediately after your container is launched.
+* Modify the contents to read:
 
 ```
 #!/bin/bash
@@ -17,6 +39,19 @@ source "/opt/ros/$ROS_DISTRO/setup.bash"
 
 /run_my_system.bash
 ```
+
+
+## Commit Changes
+
+## Repeat
+
+## Push to Dockerhub
+
+# Option 1: Pull the ROS Melodic Docker image and manually run desired commands to setup the system
+
+
+
+
 
 This will run the script `run_my_system.bash`. 
 
