@@ -26,7 +26,7 @@ Now, sync your recently created local folder with a remote directory in the S3 b
 aws s3 sync s3://vorc-events/<year>/<event> . --no-sign-request --exclude "*" --include "*<teamname>*"
 ```
 
-**Note:** Substitute <year>, <event>, and <teamname> with the year, event, and team name that you are interested. E.g.:
+**Note:** Substitute `<year>`, `<event>`, and `<teamname>` with the year, event, and team name that you are interested. E.g.:
 
 ```
 aws s3 sync s3://vorc-events/2020/phase2 . --no-sign-request --exclude "*" --include "*team_osrf*"
