@@ -40,6 +40,38 @@ source "/opt/ros/$ROS_DISTRO/setup.bash"
 /run_my_system.bash
 ```
 
+* Now create the `run_my_system.bash` script that we just referred to in `ros_entrypoint.sh`. Run
+```
+nano /run_my_system.bash
+```
+* Copy the following text into the file
+
+```
+#!/bin/bash
+
+# Create ros master if not already started
+rostopic list > /dev/null 2>&1
+retVal=$?
+if [ $retVal -ne 0 ]; then
+    roscore &
+    echo "Wait for 5s to allow rosmaster to start"
+    sleep 5s
+else
+    echo "rosmaster already setup"
+fi
+
+# Send forward command
+RATE=1
+CMD=2
+echo "Sending forward command"
+rostopic pub /cora/thrusters/left_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD} &
+rostopic pub /cora/thrusters/right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD}
+```
+* Save and exit.
+* Run `chmod +x /run_my_system.bash` to make it executable.
+
+* Run `/run_my_system.bash && rostopic echo /wamv/thrusters/left_thrust_cmd` to test if the script works. You should receive `/wamv/thrusters/left_thrust_cmd` data.
+
 
 ## Commit Changes
 
