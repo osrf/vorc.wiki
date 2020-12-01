@@ -41,7 +41,7 @@ source "/opt/ros/$ROS_DISTRO/setup.bash"
 /run_my_system.bash
 ```
 
-* Now create the `run_my_system.bash` script that we just referred to in `ros_entrypoint.sh`. Run
+* Now the entrypoint will call the `run_my_system.bash` script. This script does not exist yet, so let's create it. Run:
 ```
 nano /run_my_system.bash
 ```
