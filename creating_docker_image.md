@@ -1,5 +1,3 @@
-**DRAFT IN PROGRESS**
-
 # Creating a Docker Image for the VORC
 
 ## Overview

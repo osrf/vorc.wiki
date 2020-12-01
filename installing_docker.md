@@ -1,5 +1,3 @@
-**DRAFT IN PROGRESS**
-
 # Installing Docker
 
 ## Verify System Requirements
@@ -8,69 +6,12 @@
  * Although it is possible to use Docker on other operating systems, Ubuntu is strongly encouraged. (We have not tested and do not officially support running on other operating systems.)
  * When using Docker you do not need to have ROS/Gazebo installed on the host!
 
-## Install Supporting Tools
+## Follow the Official Installation Guide
+Docker maintains up to date instructions for installing on Ubuntu as part of their official documentation.
+* The guide is available [here](https://docs.docker.com/engine/install/ubuntu/).
+* Be sure to also complete the [Post-installation steps for Linux](https://docs.docker.com/engine/install/linux-postinstall/).
 
-```bash
-$ sudo apt install curl
-```
-
-
-## Install Docker ##
-
-Docker has two available versions: Community Edition (CE) and Enterprise Edition (EE). In this tutorial, we'll install the CE version.
-
-* Remove old versions of Docker (if installed):
-
-```bash
-$ sudo apt-get remove docker docker-engine docker.io
-```
-
-* Install the following dependencies needed to setup an external package repository:
-
-```bash
-$ sudo apt-get install apt-transport-https ca-certificates curl software-properties-common
-```
-
-* Add the official GPG key of Docker:
-
-```bash
-$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-```
-
-* Add the stable package repository:
-
-```bash
-$ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
-```
-
-* Now, we can install Docker:
-
-```bash
-$ sudo apt-get update && sudo apt-get install docker-ce
-```
-
-## Check your Docker installation:
-
- * First try running a docker container using sudo
-
-```bash
-$ sudo docker run hello-world
-```
-
-You should see the message `Hello from Docker!` confirming that your installation was successfully completed.
-
-  * Next try running as a normal user
-
-```bash
-$ docker run hello-world
-```
-
-You should see the message `Hello from Docker!` confirming that your installation was successfully completed.
-
-If you see an error that starts with text such as
-
-```bash
-docker: Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/dock
-```
-
-Then try adding yourself to the docker user group `sudo usermod -a -G docker $USER`.  Unfortunately you'll need to logoff and login for this change to complete.  Then retry running the hello-world test.
+## Install the NVIDIA Container Toolkit
+NVIDIA provides a toolkit that allows users to build and run Docker images that make use of their GPU. You will need to install this to enable your solution to access the host's Nvidia-graphics card. To do this:
+* Ensure you have an NVIDIA graphics card with the appropriate NVIDIA drivers installed on your host system.
+* Follow NVIDIA's installation instructions, [available here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#setting-up-nvidia-container-toolkit), to install the toolkit.
