@@ -14,6 +14,6 @@ Docker maintains up to date instructions for installing on Ubuntu as part of the
 * Be sure to also complete the [Post-installation steps for Linux](https://docs.docker.com/engine/install/linux-postinstall/).
 
 ## Install the NVIDIA Container Toolkit
-NVIDIA provides a toolkit that allows users to build and run Docker images that make use of their GPU. You will need to install this to enable your solution to access the host's Nvidia-graphics card.
-* First ensure you have an NVIDIA graphics card with the appropriate NVIDIA drivers installed on your host system.
+NVIDIA provides a toolkit that allows users to build and run Docker images that make use of their GPU. You will need to install this to enable your solution to access the host's Nvidia-graphics card. To do this:
+* Ensure you have an NVIDIA graphics card with the appropriate NVIDIA drivers installed on your host system.
 * Follow NVIDIA's installation instructions, [available here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#setting-up-nvidia-container-toolkit), to install the toolkit.
