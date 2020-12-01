@@ -8,10 +8,13 @@ We expect to receive from each team a single file:
 
 * The file should be named `dockerhub_image.txt`
 * It should contain the name of a Docker image to be pulled from DockerHub.
-* For example, if the Dockerhub repository is 
+* For example, if the Dockerhub repository is `teamdockerhubrepo`, the image name is `phase2solution` and the tag is `final` the contents of `dockerhub_image.txt` would simply be `teamdockerhubrepo/phase2solution:final`.
 
+### Note about private repositories
 
-**If you're using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user, which will be used by the organization to access your solution.** Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for instructions about how to create your own Docker image.
+**If you are using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user, which will be used by the organization to access your solution.** 
+
+Follow [this tutorial](https://github.com/osrf/vrx/wiki/tutorials-Creating%20a%20Dockerhub%20image%20for%20submission) for instructions about how to create your own Docker image.
 
 See the [submission process section](https://github.com//osrf/vrx/wiki-submission_process) in the wiki for instructions about how to submit these files.
 
