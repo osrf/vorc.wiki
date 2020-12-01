@@ -4,7 +4,7 @@ This guide will walk you through a process of building your Docker image by star
 
 ### Notes:
 * This method of working may be more intuitive to first-time Docker users who are accustomed to working directly on the host machine.
-* The final step of committing back to the image is crucial. If you do not commit your work, it will be lost when the container stops.
+* The final step of committing back to the image is crucial. If you do not commit your work, it will not be saved to the Docker image.
 * If you are comfortable with Docker you may prefer to create the image using a Dockerfile and entrypoint script.
 
 # Development Process
