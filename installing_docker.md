@@ -5,7 +5,8 @@
 ## Verify System Requirements
 
  * Check the Hardware section of the [System Requirements](system_requirements)
- * Although it is possible to use Docker on other operating systems, Ubuntu is strongly encouraged. (We have not tested and do not officially support running on other operating systems.)
+ * Although it is possible to use Docker on other operating systems, Ubuntu is strongly encouraged. 
+     * (We have not tested and do not officially support running on other operating systems.)
  * When using Docker you do not need to have ROS/Gazebo installed on the host!
 
 ## Install Supporting Tools
