@@ -21,9 +21,9 @@ We expect to receive from each team a single file:
 
 See the [submission process section](https://github.com//osrf/vrx/wiki-submission_process) in the wiki for instructions about how to submit this file.
 
-#### Private DockerHub repositories
+#### Important: Private DockerHub repositories
 
-* **Important**: If you are using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user so we can access your solution. 
+* If you are using a private DockerHub repository, please grant access to the `virtualrobotx` DockerHub user so we can access your solution. 
 
 #### Acceptance Criteria
 
