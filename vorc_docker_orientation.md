@@ -14,4 +14,4 @@ The VORC relies on Docker as a component of its automated evaluation system. Aft
 * Teams don't have to know the details of the host system to ensure their software runs correctly.
 * Likewise, the organizers don't have to know the details of each team's container environment.
 
-Next: [Installing Docker]()
+Next: [Installing Docker](installing_docker)
