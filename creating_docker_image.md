@@ -11,5 +11,5 @@ To participate in the VORC teams must create a Docker image that runs their virt
 * [Installing Docker](installing_docker)
 
 ## Building your Docker image
-* Option 1: Manual build from a base image
-* Option 2: Build with Dockerfile and entrypoint script
+* Option 1: [Manual build from a base image](docker_image_manual_build)
+* Option 2: [Build with Dockerfile and entrypoint script](docker_image_dockerfile_entrypoint)
