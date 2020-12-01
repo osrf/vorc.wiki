@@ -18,9 +18,10 @@ docker run --name my_container -it ros:melodic-ros-base
 * `-it` is added so that when this is complete, it starts an interactive Bash session for you to run commands.
 * This may take a few minutes to run while it downloads and extracts the image layers.
 
-## Modify the Image Environment
-This initial image is very barebones. It does not have a text editor yet, so we will install one now. 
-* From the interactive Bash session you just initiated, run
+## Modify the Container Environment
+We will now make some changes to the container from the interactive Bash session we just initiated.
+
+* This initial image is very barebones. It does not have a text editor yet, so we will install one now:
 ```
 apt-get update && apt-get install -y nano
 ```
@@ -69,8 +70,12 @@ rostopic pub /cora/thrusters/right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${C
 ```
 * Save and exit.
 * Run `chmod +x /run_my_system.bash` to make it executable.
-
-* Run `/run_my_system.bash && rostopic echo /wamv/thrusters/left_thrust_cmd` to test if the script works. You should receive `/wamv/thrusters/left_thrust_cmd` data.
+* To test this script, run
+```
+source /opt/ros/melodic/setup.bash
+/run_my_system.bash && rostopic echo /cora/thrusters/left_thrust_cmd
+``` 
+You should receive `/cora/thrusters/left_thrust_cmd` data.
 
 
 ## Commit Changes
