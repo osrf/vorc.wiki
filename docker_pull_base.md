@@ -8,5 +8,5 @@ docker run --name my_container -it ros:melodic-ros-base
 * `-it` is added so that when this is complete, it starts an interactive Bash session for you to run commands.
 * This may take a few minutes to run while it downloads and extracts the image layers.
 
-| [Up: Manual Image Development Process](docker_image_manual_build#development-process) | [Next: Modify Container Environment](docker_modify_container)|
+| [Up: Development Process Overview](docker_image_manual_build#development-process) | [Next: Modify Container Environment](docker_modify_container)|
 |---------------------------------------------------------------------------------------|----------------------------------------|
