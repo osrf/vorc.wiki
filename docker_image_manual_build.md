@@ -76,10 +76,27 @@ source /opt/ros/melodic/setup.bash
 /run_my_system.bash &
 rostopic echo /cora/thrusters/left_thrust_cmd
 ``` 
-You should receive `/cora/thrusters/left_thrust_cmd` data.
-
+* You should receive `/cora/thrusters/left_thrust_cmd` data.
+* Type CTRL-C to exit.
 
 ## Commit Changes
+You have now made some improvements to your container environment. The next step is to commit them back to the image.
+* Run `exit` in the interactive shell to leave the container.
+* Run `docker ps -a` to list all containers. You should see your container named `my_container`.
+* Copy the Container ID of `my_container`.
+* Run 
+```
+docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -a "<FULL NAME>" <Container_ID> <USERNAME>/<IMAGE_REPOSITORY_NAME>:<TAG>
+``` 
+**Notes**:
+* Your username must match the username of your Dockerhub account.
+* The image repository name is the repository name that the image will be saved to on Dockerhub.
+* The tag and colon are optional (but highly recommended) to help you version your images.
+
+**Example**: 
+```
+docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -a "Tyler Lum" a0e1e92cb6a5 tylerlum/vorc-competitor-example:v2.2020
+```
 
 ## Repeat
 
@@ -91,43 +108,8 @@ You should receive `/cora/thrusters/left_thrust_cmd` data.
 
 
 
-This will run the script `run_my_system.bash`. 
 
-* Create the `run_my_system.bash` script. `nano /run_my_system.bash`. Copy the following text into the file
 
-```
-#!/bin/bash
-
-# Create ros master if not already started
-rostopic list > /dev/null 2>&1
-retVal=$?
-if [ $retVal -ne 0 ]; then
-    roscore &
-    echo "Wait for 5s to allow rosmaster to start"
-    sleep 5s
-else
-    echo "rosmaster already setup"
-fi
-
-# Send forward command
-RATE=1
-CMD=2
-echo "Sending forward command"
-rostopic pub /wamv/thrusters/left_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD} &
-rostopic pub /wamv/thrusters/right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD}
-```
-
-* Run `chmod +x /run_my_system.bash` to make it executable.
-
-* Run `/run_my_system.bash && rostopic echo /wamv/thrusters/left_thrust_cmd` to test if the script works. You should receive `/wamv/thrusters/left_thrust_cmd` data.
-
-* Run `exit` to leave this container.
-
-* Run `docker ps -a` to list all containers. You should see your container `my_container`.
-
-* Copy the Container ID of `my_container`.
-
-* Run `docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -a "<FULL NAME>" <Container_ID> <USERNAME>/<IMAGE_REPOSITORY_NAME>:<TAG>`. Your username must match the username of your Dockerhub account. The image repository name is the repository name that the image will be saved to on Dockerhub. The tag and colon are optional (but highly recommended) to help you version your images. Example: `docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -a "Tyler Lum" a0e1e92cb6a5 tylerlum/vrx-competitor-example:v2.2019` or `docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -a "Tyler Lum" a0e1e92cb6a5 tylerlum/vrx-competitor-example`
 
 * Run `docker login`
 
