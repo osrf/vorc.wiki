@@ -5,7 +5,7 @@
 * A Docker image is an executable package that includes everything needed to run an application—the code, a runtime, libraries, environment variables, and configuration files. 
 * A Docker container is a runtime instance of an image. 
 
-To learn more about Docker images and containers, refer to Docker's has excellent [tutorials and explanations](https://docs.docker.com/get-started/).
+To learn more about Docker images and containers, refer to Docker's excellent [tutorials and explanations](https://docs.docker.com/get-started/).
 
 ## Docker and VORC
 
