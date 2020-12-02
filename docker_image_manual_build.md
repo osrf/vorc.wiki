@@ -93,7 +93,7 @@ docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -
 * The image repository name is the repository name that the image will be saved to on Dockerhub.
 * The tag and colon are optional (but highly recommended) to help you version your images.
 
-**Example**: 
+#### Example: 
 ```
 docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -a "Tyler Lum" a0e1e92cb6a5 tylerlum/vorc-competitor-example:v2.2020
 ```
