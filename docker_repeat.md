@@ -1,5 +1,7 @@
 # Repeat
-Now that you have committed your changes to a new image, you can pick up where you left off by running:
+Now that you have modified your container and committed your changes to a new image, you can repeat this process to continue to improve your system until it is ready to submit.
+
+To pick up where you left off before committing changes, run:
 ```
 docker run -it --name my_container_2 <USERNAME>/<IMAGE_REPOSITORY_NAME>:<TAG>
 ```
@@ -25,6 +27,9 @@ docker exec -it <CONTAINER_NAME> bash
 * You should now have a new bash session inside your container.
 * You can repeat this command to open new sessions as needed.
 * Note that closing the original session will also close all attached sessions.
+
+### Wrapping Up
+When your solution is ready to submit and has been committed to the local image, the last step before submitting is to [upload it to your DockerHub repository](docker_push).
 
 | [Previous: Commit Changes](docker_commit_changes)| [Up: Development Process Overview](docker_image_manual_build#development-process) |
 |---------------------------------------------------------------------------------------|----------------------------------------|
