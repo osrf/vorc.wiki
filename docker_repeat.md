@@ -29,7 +29,7 @@ docker exec -it <CONTAINER_NAME> bash
 * Note that closing the original session will also close all attached sessions.
 
 ### Wrapping Up
-When your solution is ready to submit and has been committed to the local image, the last step before submitting is to [upload it to your DockerHub repository](docker_push).
+When your solution is ready to submit and has been committed to the local image, the last step before submitting is to [upload it to your DockerHub repository](docker_push_instructions).
 
 | [Previous: Commit Changes](docker_commit_changes)| [Up: Development Process Overview](docker_image_manual_build#development-process) |
 |---------------------------------------------------------------------------------------|----------------------------------------|
