@@ -1,4 +1,3 @@
-**DRAFT IN PROGRESS**
 # Overview
 This guide will walk you through a process of building your Docker image by starting with a base image environment and executing commands to set up your system, just as you would when working directly on a host. You will then save your results by committing these commands back to the image. 
 
