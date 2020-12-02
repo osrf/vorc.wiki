@@ -2,7 +2,8 @@
 We will create a basic docker image using a Dockerfile and entrypoint scripts. This approach requires a little more familiarity with Docker but has the advantage of maintaining a very clear record of the commands required to completely build your solution from a clean environment.
 
 ### Notes:
-* If you are new to Docker you may prefer to build the image manually by running an interactive Bash shell that allows you to execute commands in the container. Instructions for this approach are [here](docker_manual_build).
+* If you are new to Docker you may prefer to build the image manually by running an interactive Bash shell that allows you to execute commands in the container. 
+* Instructions for this approach are [here](docker_image_manual_build).
 
 # Development Process
 Follow the steps below to build your image:
