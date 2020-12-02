@@ -88,7 +88,7 @@ You have now made some improvements to your container environment. The next step
 ```
 docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -a "<FULL NAME>" <Container_ID> <USERNAME>/<IMAGE_REPOSITORY_NAME>:<TAG>
 ``` 
-**Notes**:
+#### Notes:
 * Your username must match the username of your Dockerhub account.
 * The image repository name is the repository name that the image will be saved to on Dockerhub.
 * The tag and colon are optional (but highly recommended) to help you version your images.
@@ -97,19 +97,42 @@ docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -
 ```
 docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -a "Tyler Lum" a0e1e92cb6a5 tylerlum/vorc-competitor-example:v2.2020
 ```
+#### Test
+The command above should have created a new image from your original. To make sure this worked, run
+```
+docker image ls
+```
+and verify that your new container is listed.
 
 ## Repeat
+Now that you have committed your changes to a new image, you can pick up where you left off by running:
+```
+docker run -it --name my_container_2 <USERNAME>/<IMAGE_REPOSITORY_NAME>:<TAG>
+```
+where the values of `<USERNAME>`, `<IMAGE_REPOSITORY_NAME>` and `<TAG>` should match what you used when you ran the `commit` command.
+
+#### Notes:
+* Docker will not allow you to re-use an image name (i.e. `my_container`) without first deleting the original. There are more sophisticated ways around this but for simplicity we are just using a different name each time.
+* You'll notice your container is now running the script we created, and killing the script will cause the container to exit.
+* To override the entry point and start an interactive bash session instead, run:
+
+```
+docker run -it --name <CONTAINER_NAME> --entrypoint bash <USERNAME>/<IMAGE_REPOSITORY_NAME>:<TAG>
+```
+where `<CONTAINER_NAME>` can be any name of your choosing.
+
+#### Starting a new interactive Bash session
+It is often useful to be able to open a new Bash session into a running container. To do this:
+* Leave the container running and open a new terminal.
+* Run
+```
+docker exec -it <CONTAINER_NAME> bash
+```
+* You should now have a new bash session inside your container.
+* You can repeat this command to open new sessions as needed.
+* Note that closing the original session will also close all attached sessions.
 
 ## Push to Dockerhub
-
-# Option 1: Pull the ROS Melodic Docker image and manually run desired commands to setup the system
-
-
-
-
-
-
-
 
 * Run `docker login`
 
@@ -117,4 +140,6 @@ docker commit -m "Start off ros-melodic-base, add run_my_system simple script" -
 
 * You should be able to log onto your Dockerhub account and see your new repository. 
 
-* Optional: If you want to keep your repository private, you can click on your repository, then click Settings, then Make Private. To ensure that your Docker image can be evaluated, you can click Collaborators and add the desired Docker ID. Exact details about submission and Docker ID are coming soon. 
+#### Optional:
+If you want to keep your repository private, you can click on your repository, then click Settings, then Make Private.
+* To ensure that your Docker image can be evaluated, you can click Collaborators and add the `virtualrobotx` DockerHub user.
