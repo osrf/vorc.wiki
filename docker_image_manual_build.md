@@ -133,11 +133,11 @@ docker exec -it <CONTAINER_NAME> bash
 * Note that closing the original session will also close all attached sessions.
 
 ## Push to Dockerhub
+You now have created a local Docker image on your host machine. Before submitting your solution, you will need to push this image to the DockerHub repository you created.
 
+#### Steps:
 * Run `docker login`
-
-* Run `docker push <USERNAME>/<IMAGE_REPOSITORY_NAME>:<TAG>` with the same information as the previous step. Eg. `docker push tylerlum/vrx-competitor-example:v2.2019`
-
+* Run `docker push <USERNAME>/<IMAGE_REPOSITORY_NAME>:<TAG>` with the same values you used when you created the image. E.g. `docker push tylerlum/vorc-competitor-example:v2.2020`
 * You should be able to log onto your Dockerhub account and see your new repository. 
 
 #### Optional:
