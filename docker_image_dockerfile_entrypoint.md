@@ -9,6 +9,7 @@ We will create a basic docker image using a Dockerfile and entrypoint scripts. T
 Follow the steps below to build your image:
 * [Prepare the Dockerfile and scripts](dockerfile_scripts)
 * [Build, run and tag the image](dockerfile_build_run)
+* [Examine your container](docker_examine_container)
 
 # Push to Dockerhub
 * Completing process above will create a local Docker image on your host machine.
