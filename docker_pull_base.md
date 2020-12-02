@@ -1,6 +1,6 @@
 # Pull the Base Image
 
-We begin be acquiring a basic Docker image to use as our initial working environment. Run: 
+We begin by acquiring a basic Docker image to use as our initial working environment. Run: 
 ```
 docker run --name my_container -it ros:melodic-ros-base
 ```
