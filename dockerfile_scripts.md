@@ -26,7 +26,7 @@ COPY ./ros_entrypoint.sh /
 ```
 
 ## Prepare `ros_entrypoint.sh`
-* Run `gedit ros_entrypoint.sh` to create your script. Copy the following text into the file
+* Run `gedit ros_entrypoint.sh` and copy the following text into the file:
 
 ```
 #!/bin/bash
@@ -41,7 +41,7 @@ source "/opt/ros/$ROS_DISTRO/setup.bash"
 Then run `chmod +x ros_entrypoint.sh` to make it executable.
 
 ## Prepare `run_my_system.sh`
-* Run `gedit run_my_system.sh` to create your script. Copy the following text into the file
+* Run `gedit run_my_system.sh` and copy the following text into the file:
 
 ```
 #!/bin/bash
@@ -61,8 +61,8 @@ fi
 RATE=1
 CMD=2
 echo "Sending forward command"
-rostopic pub /left_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD} &
-rostopic pub /right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD}
+rostopic pub /vorc/thrusters/left_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD} &
+rostopic pub /vorc/thrusters/right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${CMD}
 ```
 
 Then run `chmod +x run_my_system.bash` to make it executable.
