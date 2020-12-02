@@ -15,4 +15,4 @@ This guide will walk you through a process of building your Docker image by star
 # Push to Dockerhub
 * Following the process above will create a local Docker image on your host machine.
 * Before submitting your solution, you will need to push this image to the DockerHub repository you created.
-* Click here to see [instructions for pushing your image to your DockerHub repository](docker_push_instructions).
+* [Click here to see instructions for pushing your image to your DockerHub repository](docker_push_instructions).
