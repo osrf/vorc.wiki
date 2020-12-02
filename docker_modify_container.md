@@ -1,4 +1,4 @@
 **DRAFT**
 
-| [Previous: Pull the Base Image] (docker_modify_container)| [Up: Manual Image Development Process](docker_image_manual_build#development-process) | [Next: Modify Container Environment] (docker_modify_container)|
+| [Previous: Pull the Base Image](docker_pull_base)| [Up: Development Process Overview](docker_image_manual_build#development-process) | [Next: Commit Changes] (docker_commit_changes)|
 |---------------------------------------------------------------------------------------|----------------------------------------|-|
