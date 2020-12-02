@@ -7,7 +7,7 @@ We will create a basic docker image using a Dockerfile and entrypoint scripts. T
 
 # Development Process
 Follow the steps below to build your image:
-* [Prepare Dockerfile and scripts](dockerfile_scripts)
+* [Prepare the Dockerfile and scripts](dockerfile_scripts)
 * [Build, run and tag the image](dockerfile_build_run)
 
 # Push to Dockerhub
