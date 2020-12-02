@@ -19,7 +19,7 @@ We expect to receive from each team a single file:
 * It should contain the name of a Docker image to be pulled from DockerHub.
 * For example, if the Dockerhub repository is `teamdockerhubrepo`, the image name is `phase2solution` and the tag is `final` the contents of `dockerhub_image.txt` would simply be `teamdockerhubrepo/phase2solution:final`.
 
-See the [submission process section](https://github.com//osrf/vrx/wiki-submission_process) in the wiki for instructions about how to submit this file.
+See the [submission process section](https://github.com/osrf/vorc/wiki/submission_process) in the wiki for instructions about how to submit this file.
 
 #### Important: Private DockerHub repositories
 
