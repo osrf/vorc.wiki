@@ -54,7 +54,7 @@ rostopic pub /cora/thrusters/right_thrust_cmd std_msgs/Float32 -r ${RATE} -- ${C
 ```
 source /opt/ros/melodic/setup.bash
 /run_my_system.bash &
-rostopic echo /cora/thrusters/left_thrust_cmd
+sleep 5s;rostopic echo /cora/thrusters/left_thrust_cmd
 ``` 
 * You should receive `/cora/thrusters/left_thrust_cmd` data.
 * Type CTRL-C to exit.
