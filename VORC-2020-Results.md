@@ -1,5 +1,3 @@
-# VORC 2020 Results #
-
 ## Phase 2: VORC Challenge ##
 
 ### Overall Results ###
