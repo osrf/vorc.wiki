@@ -14,7 +14,7 @@ teamKanaloa        |  University of Hawaii | 18   |   5     |
 
 ### Ranking by Task ###
 
-The following table includes the results for each of the four VORC tasks.  The rank score for each task is derived from the task score as described in the [VORC Competition and Task Descriptions document](https://github.com/osrf/vorc/wiki/documentation).
+The following table includes the results for each of the four VORC tasks.  The rank score for each task is derived from the task score as described in the [VORC Competition and Task Descriptions document](https://github.com/osrf/vorc/wiki/).
 
 Team               | Station keeping | Wayfinding | Perception | Gymkhana      |
 ----------------   | ------------    |--------    | --------   | ---------     | 
@@ -27,7 +27,7 @@ the_italian_job    |  1              |  4         |   3        |  1            |
 
 ### Scoring by Task ###
 
-The table below reports the overall score for each team on each of the four VORC 2020 tasks.  Each task score represents the summary of task performance over two trial runs for each task.  The details of how each task is scored are available in the  [VORC Competition and Task Descriptions document](https://github.com/osrf/vorc/wiki/documentation).
+The table below reports the overall score for each team on each of the four VORC 2020 tasks.  Each task score represents the summary of task performance over two trial runs for each task.  The details of how each task is scored are available in the  [VORC Competition and Task Descriptions document](https://github.com/osrf/vorc/wiki/).
 
 Team               | Station keeping | Wayfinding | Perception | Gymkhana #1 / #2     |
 ----------------   | ------------    |--------    | --------   | ---------     |
