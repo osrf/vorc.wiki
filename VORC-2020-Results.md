@@ -1,4 +1,4 @@
-## Phase 2: VORC Challenge ##
+## Phase 2: VORC ##
 
 ### Overall Results ###
 
@@ -88,7 +88,7 @@ All logs are available. See [this tutorial](https://github.com/osrf/vorc/wiki/do
 
 ## Phase 1: Hello World ##
 
-For [Phase 1 of the VORC](https://github.com/osrf/vorc/wiki/events-20-phase1), teams were tasked with creating a video to demonstrate their ability to setup, provision and run the VORC environment.  This first step, "Hello World", showed that teams are well on their way to being able to submit full solutions for the next step, [Phase 2: Final challenge](https://github.com/osrf/vorc/wiki/events-20-phase2).
+For [Phase 1 of the VORC](https://github.com/osrf/vorc/wiki/events-20-phase1), teams were tasked with creating a video to demonstrate their ability to setup, provision and run the VORC environment.  This first step, "Hello World", showed that teams are well on their way to being able to submit full solutions for the next step, [Phase 2: VORC](https://github.com/osrf/vorc/wiki/events-20-phase2).
 
 Below are links to the 13 videos submitted by student and faculty teams from universities around the world.  
 
