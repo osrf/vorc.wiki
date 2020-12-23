@@ -6,11 +6,13 @@ The following table includes the overall VORC results for each team.  The "Total
 
 Team               | Affiliation | Total | Ranking | 
 ----------------   | ----------- | ------| ------  |
-TeamCCOM           |  University of New Hampshire | 8   |   1     | 
+TeamCCOM<sup>1</sup>           |  University of New Hampshire | 8   |   1     | 
 the_italian_job    |  -- | 9   |   2     | 
 bumblebee          |  National University of Singapore | 12 |   3     |
 gt-mrg             |  Georgia Tech | 13   |   4     |
 teamKanaloa        |  University of Hawaii | 18   |   5     |
+
+<sup>1</sup>This team resubmitted their solution a few days after the deadline because we were unable to run their code with CUDA support. The team submitted a non-CUDA alternative. 
 
 ### Ranking by Task ###
 
