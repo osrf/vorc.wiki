@@ -7,7 +7,7 @@ The following table includes the overall VORC results for each team.  The "Total
 Team               | Affiliation | Total | Ranking | 
 ----------------   | ----------- | ------| ------  |
 TeamCCOM<sup>1</sup>           |  University of New Hampshire | 8   |   1     | 
-the_italian_job    |  -- | 9   |   2     | 
+the_italian_job    |  None | 9   |   2     | 
 bumblebee          |  National University of Singapore | 12 |   3     |
 gt-mrg             |  Georgia Institute of Technology | 13   |   4     |
 teamKanaloa        |  University of Hawaii at Manoa | 18   |   5     |
