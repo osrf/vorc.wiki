@@ -52,7 +52,7 @@ To open RViz with a configuration made for the CoRa model, open a third terminal
 roslaunch vorc_gazebo rviz.launch
 ```
 
-RViz should open and display the WAM-V and a camera! Try driving around to see the robot move both in Gazebo and RViz.
+RViz should open and display the robot and a camera! Try driving around to see the robot move both in Gazebo and RViz.
 
 ## Customizing RViz
 
@@ -62,6 +62,6 @@ The example launch file above runs RViz with a preconfigured set of topics. You 
 
 ### Change Fixed Frame
 
-The example RViz config starts with "odom" set as the frame everything is displayed in. If you are using the example URDF with a GPS and IMU and running the localization_example.launch, this frame should exist. However, if you are using a custom URDF/localization which does not publish an odom frame, you can always switch the frame to base_link to display messages relative to the WAM-V:
+The example RViz config starts with "odom" set as the frame everything is displayed in. If you are using the example URDF with a GPS and IMU and running the localization_example.launch, this frame should exist. However, if you are using a custom URDF/localization which does not publish an odom frame, you can always switch the frame to base_link to display messages relative to the robot:
 
 ![](https://github.com/osrf/vrx/wiki/images/636844775-rvizswitchframe.png)
